@@ -37,7 +37,7 @@ RTX 4090 · MoE-CTS · Visualization disabled · 50 measured iterations after 10
 
 - **Parallelism and history**: increase the default environment count from 8192 to 16384 and observation history from 5 to 10 frames
 - **Heights and augmentation**: use RayCaster for terrain-height queries and introduce left-right symmetry augmentation, absent from the Gym version
-- **Motors and terrains**: use Unitree's official Go2HV motor model as a reference; add tyre and small-column terrains
+- **Motors and terrains**: use the upstream motor model as a reference (see [third-party notices](../THIRD_PARTY_NOTICES.md)); add tyre and small-column terrains
 - **Terrain-dependent limits**: dynamically adjust velocity-command limits according to the terrain at the robot's current position
 
 ## Engineering support

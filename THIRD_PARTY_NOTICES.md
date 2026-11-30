@@ -8,3 +8,5 @@ The Kinatric grants in [LICENSING.md](LICENSING.md) do not replace third-party t
 - Isaac Lab, Isaac Sim, simulation engines, datasets and other dependencies have their own applicable terms; no license to third-party content is created here.
 
 This inventory describes the source snapshot, not a certification of every dependency or archive. Review the exact contents of each release, including embedded notices in vendor binaries.
+
+The historical migration notes in `docs/from_gym_to_lab.md` reference the Unitree Go2HV motor model. This attribution describes the upstream implementation, not the current D2 hardware.
