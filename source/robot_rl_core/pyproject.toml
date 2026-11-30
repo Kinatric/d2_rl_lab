@@ -43,4 +43,4 @@ where = ["."]
 include = ["robot_rl_core*"]
 
 [tool.setuptools]
-license-files = ["COPYING", "LICENSE*", "LICENSES/*.txt", "LICENSING.md", "THIRD_PARTY_NOTICES.md"]
+license-files = ["COPYING", "LICENSE*", "licenses/*.txt", "LICENSING.md", "THIRD_PARTY_NOTICES.md"]
